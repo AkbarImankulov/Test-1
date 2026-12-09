@@ -64,6 +64,7 @@ class Window(QtW.QWidget):
         self._f11_shortcut = QtG.QShortcut("F11", self)
         self._f11_shortcut.setContext(QtC.Qt.ShortcutContext.WidgetWithChildrenShortcut)
         self._f11_shortcut.activated.connect(self.toggle_fullscreen)
+        self._f11_shortcut.setAutoRepeat(False)
 
         self._update_geometry()
         self._apply_icon()
