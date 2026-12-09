@@ -1,12 +1,13 @@
 import pathlib
 
+"""Ищет файл по имени или относительному пути внутри базовой директории."""
 def find_file(
     target_name: str, 
     base_path: str | pathlib.Path | None = None,
     *,
     as_str = True    
 ) -> pathlib.Path | None:
-    """Ищет файл по имени или относительному пути внутри базовой директории."""
+    
     if not target_name:
         return None
 
