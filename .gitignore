@@ -1,9 +1,15 @@
+# Блокируем всё
 *
 
+# Разрешаем .gitignore и отдельные файлы в корне
 !.gitignore
-
 !Path_Search.py
 !PyQt_Setting.py
 
-!find_context
-!test_file
+# Разрешаем папку find_context и все файлы внутри неё
+!find_context/
+!find_context/**
+
+# Разрешаем папку test_file и все файлы внутри неё
+!test_file/
+!test_file/**
