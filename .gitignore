@@ -1,0 +1,9 @@
+*
+
+!.gitignore
+
+!Path_Search.py
+!PyQt_Setting.py
+
+!find_context
+!test_file
