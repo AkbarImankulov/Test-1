@@ -5,7 +5,7 @@
 !.gitignore
 !Path_Search.py
 !PyQt_Setting.py
-!01_10.12.2026.py
+!a1_part2.py
 
 # Разрешаем папку find_context и все файлы внутри неё
 !find_context/
